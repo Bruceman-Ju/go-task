@@ -1,0 +1,941 @@
+{
+    "info": {
+        "name": "blog_sys of Gin and Gorm",
+        "description": "",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "用户注册",
+            "description": "",
+            "event": [],
+            "auth": {},
+            "request": {
+                "auth": {},
+                "method": "POST",
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n  \"username\": \"testuser\",\n  \"password\": \"password123\",\n  \"email\": \"test@example.com\"\n}",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    }
+                },
+                "header": [],
+                "url": {
+                    "raw": "{{baseUrl}}/api/user/register",
+                    "path": [
+                        "api",
+                        "user",
+                        "register"
+                    ],
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "query": [],
+                    "variable": []
+                }
+            },
+            "response": [
+                {
+                    "name": "用户注册-用户名已存在",
+                    "originalRequest": {
+                        "method": "POST",
+                        "header": [],
+                        "url": {
+                            "raw": "{{baseUrl}}/api/user/register",
+                            "path": [
+                                "api",
+                                "user",
+                                "register"
+                            ],
+                            "host": [
+                                "{{baseUrl}}"
+                            ],
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"username\": \"testuser1\",\n    \"password\": \"password123\",\n    \"email\": \"test@example.com\"\n}",
+                            "options": {
+                                "raw": {
+                                    "language": "json"
+                                }
+                            }
+                        }
+                    },
+                    "cookie": []
+                },
+                {
+                    "name": "用户注册-邮箱已存在",
+                    "originalRequest": {
+                        "method": "POST",
+                        "header": [],
+                        "url": {
+                            "raw": "{{baseUrl}}/api/user/register",
+                            "path": [
+                                "api",
+                                "user",
+                                "register"
+                            ],
+                            "host": [
+                                "{{baseUrl}}"
+                            ],
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"username\": \"testuser11\",\n    \"password\": \"password123\",\n    \"email\": \"test@example.com\"\n}",
+                            "options": {
+                                "raw": {
+                                    "language": "json"
+                                }
+                            }
+                        }
+                    },
+                    "cookie": []
+                },
+                {
+                    "name": "用户注册-成功",
+                    "originalRequest": {
+                        "method": "POST",
+                        "header": [],
+                        "url": {
+                            "raw": "{{baseUrl}}/api/user/register",
+                            "path": [
+                                "api",
+                                "user",
+                                "register"
+                            ],
+                            "host": [
+                                "{{baseUrl}}"
+                            ],
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"username\": \"testuser111\",\n    \"password\": \"password123\",\n    \"email\": \"test111@example.com\"\n}",
+                            "options": {
+                                "raw": {
+                                    "language": "json"
+                                }
+                            }
+                        }
+                    },
+                    "cookie": []
+                }
+            ],
+            "protocolProfileBehavior": {
+                "strictSSL": false,
+                "followRedirects": true
+            }
+        },
+        {
+            "name": "用户登陆",
+            "description": "",
+            "event": [],
+            "auth": {},
+            "request": {
+                "auth": {},
+                "method": "POST",
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"username\": \"testuser111\",\n    \"password\": \"password123\"\n}",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    }
+                },
+                "header": [],
+                "url": {
+                    "raw": "{{baseUrl}}/api/user/login",
+                    "path": [
+                        "api",
+                        "user",
+                        "login"
+                    ],
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "query": [],
+                    "variable": []
+                }
+            },
+            "response": [
+                {
+                    "name": "用户登陆接口-用户不存在",
+                    "originalRequest": {
+                        "method": "POST",
+                        "header": [],
+                        "url": {
+                            "raw": "{{baseUrl}}/api/user/login",
+                            "path": [
+                                "api",
+                                "user",
+                                "login"
+                            ],
+                            "host": [
+                                "{{baseUrl}}"
+                            ],
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"username\": \"testuser1111\",\n    \"password\": \"password123\"\n}",
+                            "options": {
+                                "raw": {
+                                    "language": "json"
+                                }
+                            }
+                        }
+                    },
+                    "cookie": []
+                },
+                {
+                    "name": "用户登陆接口-成功",
+                    "originalRequest": {
+                        "method": "POST",
+                        "header": [],
+                        "url": {
+                            "raw": "{{baseUrl}}/api/user/login",
+                            "path": [
+                                "api",
+                                "user",
+                                "login"
+                            ],
+                            "host": [
+                                "{{baseUrl}}"
+                            ],
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"username\": \"testuser111\",\n    \"password\": \"password123\"\n}",
+                            "options": {
+                                "raw": {
+                                    "language": "json"
+                                }
+                            }
+                        }
+                    },
+                    "cookie": []
+                }
+            ],
+            "protocolProfileBehavior": {
+                "strictSSL": false,
+                "followRedirects": true
+            }
+        },
+        {
+            "name": "未认证用户创建文章",
+            "description": "",
+            "event": [],
+            "auth": {},
+            "request": {
+                "auth": {},
+                "method": "POST",
+                "body": {
+                    "mode": "raw",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    }
+                },
+                "header": [
+                    {
+                        "key": "Authorization",
+                        "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjozLCJleHAiOjE3NTczMjc1MDgsImlhdCI6MTc1NzMyNTcwOCwic3ViIjoidGVzdHVzZXIifQ.0nBIWh2nVT2moz0KxnqCUp12d_trOYLPkU4y5JY8zWw",
+                        "description": "",
+                        "type": "string"
+                    }
+                ],
+                "url": {
+                    "raw": "{{baseUrl}}/api/post",
+                    "path": [
+                        "api",
+                        "post"
+                    ],
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "query": [],
+                    "variable": []
+                }
+            },
+            "response": [
+                {
+                    "name": "未认证用户创建文章",
+                    "originalRequest": {
+                        "method": "POST",
+                        "header": [],
+                        "url": {
+                            "raw": "{{baseUrl}}/api/post",
+                            "path": [
+                                "api",
+                                "post"
+                            ],
+                            "host": [
+                                "{{baseUrl}}"
+                            ],
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"title\": \"web3 BTC\",\n    \"content\": \"content BTC\"\n}",
+                            "options": {
+                                "raw": {
+                                    "language": "json"
+                                }
+                            }
+                        }
+                    },
+                    "cookie": []
+                }
+            ],
+            "protocolProfileBehavior": {
+                "strictSSL": false,
+                "followRedirects": true
+            }
+        },
+        {
+            "name": "认证用户创建文章",
+            "description": "",
+            "event": [],
+            "auth": {},
+            "request": {
+                "auth": {},
+                "method": "POST",
+                "body": {
+                    "mode": "raw",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    }
+                },
+                "header": [
+                    {
+                        "key": "Authorization",
+                        "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjowLCJleHAiOjE3NTczMTU5NDksImlhdCI6MTc1NzMxNDE0OSwic3ViIjoiYnJ1Y2VtYW4ifQ.oybID5ovRqtJ2Vo09vMq8HMmv1buyNf4jzsYODYGKIM",
+                        "description": "",
+                        "type": "string"
+                    }
+                ],
+                "url": {
+                    "raw": "{{baseUrl}}/api/post",
+                    "path": [
+                        "api",
+                        "post"
+                    ],
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "query": [],
+                    "variable": []
+                }
+            },
+            "response": [
+                {
+                    "name": "认证用户创建文章成功",
+                    "originalRequest": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Authorization",
+                                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2LCJleHAiOjE3NTczMzA4NjIsImlhdCI6MTc1NzMyOTA2Miwic3ViIjoidGVzdHVzZXIxMTEifQ.kjza5EjElAbo-V9PXb78axCjeheFRAAOoFP2skASAPc",
+                                "description": "",
+                                "disabled": false
+                            }
+                        ],
+                        "url": {
+                            "raw": "{{baseUrl}}/api/post",
+                            "path": [
+                                "api",
+                                "post"
+                            ],
+                            "host": [
+                                "{{baseUrl}}"
+                            ],
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"title\": \"btc title\",\n    \"content\": \"btc content\"\n}",
+                            "options": {
+                                "raw": {
+                                    "language": "json"
+                                }
+                            }
+                        }
+                    },
+                    "cookie": []
+                }
+            ],
+            "protocolProfileBehavior": {
+                "strictSSL": false,
+                "followRedirects": true
+            }
+        },
+        {
+            "name": "获取所有文章列表",
+            "description": "",
+            "event": [],
+            "auth": {},
+            "request": {
+                "auth": {},
+                "method": "GET",
+                "body": {},
+                "header": [
+                    {
+                        "key": "Authorization",
+                        "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjozLCJleHAiOjE3NTczMjMwOTYsImlhdCI6MTc1NzMyMTI5Niwic3ViIjoidGVzdHVzZXIifQ.L_Y72akmYp9UjJNzcw9cT3UUuOodW21kT40exKiAEfw",
+                        "description": "",
+                        "type": "string"
+                    }
+                ],
+                "url": {
+                    "raw": "{{baseUrl}}/api/posts",
+                    "path": [
+                        "api",
+                        "posts"
+                    ],
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "query": [],
+                    "variable": []
+                }
+            },
+            "response": [
+                {
+                    "name": "获取所有文章-成功",
+                    "originalRequest": {
+                        "method": "GET",
+                        "header": [
+                            {
+                                "key": "Authorization",
+                                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2LCJleHAiOjE3NTczMzA4NjIsImlhdCI6MTc1NzMyOTA2Miwic3ViIjoidGVzdHVzZXIxMTEifQ.kjza5EjElAbo-V9PXb78axCjeheFRAAOoFP2skASAPc",
+                                "description": "",
+                                "disabled": false
+                            }
+                        ],
+                        "url": {
+                            "raw": "{{baseUrl}}/api/posts",
+                            "path": [
+                                "api",
+                                "posts"
+                            ],
+                            "host": [
+                                "{{baseUrl}}"
+                            ],
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {}
+                    },
+                    "cookie": []
+                }
+            ],
+            "protocolProfileBehavior": {
+                "strictSSL": false,
+                "followRedirects": true
+            }
+        },
+        {
+            "name": "单个文章的详细信息",
+            "description": "",
+            "event": [],
+            "auth": {},
+            "request": {
+                "auth": {},
+                "method": "GET",
+                "body": {},
+                "header": [
+                    {
+                        "key": "Authorization",
+                        "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjozLCJleHAiOjE3NTczMjMwOTYsImlhdCI6MTc1NzMyMTI5Niwic3ViIjoidGVzdHVzZXIifQ.L_Y72akmYp9UjJNzcw9cT3UUuOodW21kT40exKiAEfw",
+                        "description": "",
+                        "type": "string"
+                    }
+                ],
+                "url": {
+                    "raw": "{{baseUrl}}/api/posts/2",
+                    "path": [
+                        "api",
+                        "posts",
+                        "2"
+                    ],
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "query": [],
+                    "variable": []
+                }
+            },
+            "response": [
+                {
+                    "name": "认证用户获取单个文章-成功",
+                    "originalRequest": {
+                        "method": "GET",
+                        "header": [
+                            {
+                                "key": "Authorization",
+                                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2LCJleHAiOjE3NTczMzA4NjIsImlhdCI6MTc1NzMyOTA2Miwic3ViIjoidGVzdHVzZXIxMTEifQ.kjza5EjElAbo-V9PXb78axCjeheFRAAOoFP2skASAPc",
+                                "description": "",
+                                "disabled": false
+                            }
+                        ],
+                        "url": {
+                            "raw": "{{baseUrl}}/api/posts/2",
+                            "path": [
+                                "api",
+                                "posts",
+                                "2"
+                            ],
+                            "host": [
+                                "{{baseUrl}}"
+                            ],
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {}
+                    },
+                    "cookie": []
+                }
+            ],
+            "protocolProfileBehavior": {
+                "strictSSL": false,
+                "followRedirects": true
+            }
+        },
+        {
+            "name": "只有文章的作者更新自己的文章",
+            "description": "",
+            "event": [],
+            "auth": {},
+            "request": {
+                "auth": {},
+                "method": "PUT",
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"title\": \"string\",\n    \"content\": \"string\"\n}",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    }
+                },
+                "header": [
+                    {
+                        "key": "Authorization",
+                        "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjozLCJleHAiOjE3NTczMjMwOTYsImlhdCI6MTc1NzMyMTI5Niwic3ViIjoidGVzdHVzZXIifQ.L_Y72akmYp9UjJNzcw9cT3UUuOodW21kT40exKiAEfw",
+                        "description": "",
+                        "type": "string"
+                    }
+                ],
+                "url": {
+                    "raw": "{{baseUrl}}/api/post/5",
+                    "path": [
+                        "api",
+                        "post",
+                        "5"
+                    ],
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "query": [
+                        {
+                            "key": "id",
+                            "value": "6",
+                            "description": "",
+                            "type": "string"
+                        }
+                    ],
+                    "variable": []
+                }
+            },
+            "response": [
+                {
+                    "name": "认证的用户修改别人文章-失败",
+                    "originalRequest": {
+                        "method": "PUT",
+                        "header": [
+                            {
+                                "key": "Authorization",
+                                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2LCJleHAiOjE3NTczMzA4NjIsImlhdCI6MTc1NzMyOTA2Miwic3ViIjoidGVzdHVzZXIxMTEifQ.kjza5EjElAbo-V9PXb78axCjeheFRAAOoFP2skASAPc",
+                                "description": "",
+                                "disabled": false
+                            }
+                        ],
+                        "url": {
+                            "raw": "{{baseUrl}}/api/post/5",
+                            "path": [
+                                "api",
+                                "post",
+                                "5"
+                            ],
+                            "host": [
+                                "{{baseUrl}}"
+                            ],
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"title\": \"web3\",\n    \"content\": \"web3 content modified\"\n}",
+                            "options": {
+                                "raw": {
+                                    "language": "json"
+                                }
+                            }
+                        }
+                    },
+                    "cookie": []
+                },
+                {
+                    "name": "用户修改自己文章",
+                    "originalRequest": {
+                        "method": "PUT",
+                        "header": [
+                            {
+                                "key": "Authorization",
+                                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2LCJleHAiOjE3NTczMzE2OTUsImlhdCI6MTc1NzMyOTg5NSwic3ViIjoidGVzdHVzZXIxMTEifQ.-26MTm3IpQcBDHzX4ulY2tEcdJ493czOfll5njG-_qs",
+                                "description": "",
+                                "disabled": false
+                            }
+                        ],
+                        "url": {
+                            "raw": "{{baseUrl}}/api/post/5",
+                            "path": [
+                                "api",
+                                "post",
+                                "5"
+                            ],
+                            "host": [
+                                "{{baseUrl}}"
+                            ],
+                            "query": [
+                                {
+                                    "key": "id",
+                                    "value": "6",
+                                    "description": "",
+                                    "disabled": false
+                                }
+                            ],
+                            "variable": []
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"title\": \"weee\",\n    \"content\": \"strbbbbing\"\n}",
+                            "options": {
+                                "raw": {
+                                    "language": "json"
+                                }
+                            }
+                        }
+                    },
+                    "cookie": []
+                }
+            ],
+            "protocolProfileBehavior": {
+                "strictSSL": false,
+                "followRedirects": true
+            }
+        },
+        {
+            "name": "只有文章作者删除文章",
+            "description": "",
+            "event": [],
+            "auth": {},
+            "request": {
+                "auth": {},
+                "method": "DELETE",
+                "body": {},
+                "header": [
+                    {
+                        "key": "Authorization",
+                        "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2LCJleHAiOjE3NTczMzE2OTUsImlhdCI6MTc1NzMyOTg5NSwic3ViIjoidGVzdHVzZXIxMTEifQ.-26MTm3IpQcBDHzX4ulY2tEcdJ493czOfll5njG-_qs",
+                        "description": "",
+                        "type": "string"
+                    }
+                ],
+                "url": {
+                    "raw": "{{baseUrl}}/api/posts/4",
+                    "path": [
+                        "api",
+                        "posts",
+                        "4"
+                    ],
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "query": [],
+                    "variable": []
+                }
+            },
+            "response": [
+                {
+                    "name": "认证用户删除已经删除文章-成功",
+                    "originalRequest": {
+                        "method": "DELETE",
+                        "header": [
+                            {
+                                "key": "Authorization",
+                                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2LCJleHAiOjE3NTczMzE2OTUsImlhdCI6MTc1NzMyOTg5NSwic3ViIjoidGVzdHVzZXIxMTEifQ.-26MTm3IpQcBDHzX4ulY2tEcdJ493czOfll5njG-_qs",
+                                "description": "",
+                                "disabled": false
+                            }
+                        ],
+                        "url": {
+                            "raw": "{{baseUrl}}/api/posts/4",
+                            "path": [
+                                "api",
+                                "posts",
+                                "4"
+                            ],
+                            "host": [
+                                "{{baseUrl}}"
+                            ],
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {}
+                    },
+                    "cookie": []
+                },
+                {
+                    "name": "认证用户删除文章-成功",
+                    "originalRequest": {
+                        "method": "DELETE",
+                        "header": [
+                            {
+                                "key": "Authorization",
+                                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2LCJleHAiOjE3NTczMzE2OTUsImlhdCI6MTc1NzMyOTg5NSwic3ViIjoidGVzdHVzZXIxMTEifQ.-26MTm3IpQcBDHzX4ulY2tEcdJ493czOfll5njG-_qs",
+                                "description": "",
+                                "disabled": false
+                            }
+                        ],
+                        "url": {
+                            "raw": "{{baseUrl}}/api/posts/4",
+                            "path": [
+                                "api",
+                                "posts",
+                                "4"
+                            ],
+                            "host": [
+                                "{{baseUrl}}"
+                            ],
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {}
+                    },
+                    "cookie": []
+                }
+            ],
+            "protocolProfileBehavior": {
+                "strictSSL": false,
+                "followRedirects": true
+            }
+        },
+        {
+            "name": "已认证的用户可以对文章发表评论",
+            "description": "",
+            "event": [],
+            "auth": {},
+            "request": {
+                "auth": {},
+                "method": "POST",
+                "body": {
+                    "mode": "raw",
+                    "raw": "{}",
+                    "options": {
+                        "raw": {
+                            "language": "json"
+                        }
+                    }
+                },
+                "header": [
+                    {
+                        "key": "Authorization",
+                        "value": "",
+                        "description": "",
+                        "type": "string"
+                    }
+                ],
+                "url": {
+                    "raw": "{{baseUrl}}/api/comment",
+                    "path": [
+                        "api",
+                        "comment"
+                    ],
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "query": [],
+                    "variable": []
+                }
+            },
+            "response": [
+                {
+                    "name": "添加评论",
+                    "originalRequest": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Authorization",
+                                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2LCJleHAiOjE3NTczMzE2OTUsImlhdCI6MTc1NzMyOTg5NSwic3ViIjoidGVzdHVzZXIxMTEifQ.-26MTm3IpQcBDHzX4ulY2tEcdJ493czOfll5njG-_qs",
+                                "description": "",
+                                "disabled": false
+                            }
+                        ],
+                        "url": {
+                            "raw": "{{baseUrl}}/api/comment",
+                            "path": [
+                                "api",
+                                "comment"
+                            ],
+                            "host": [
+                                "{{baseUrl}}"
+                            ],
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"post_id\": 5,\n    \"content\": \"aasffasd\"\n}",
+                            "options": {
+                                "raw": {
+                                    "language": "json"
+                                }
+                            }
+                        }
+                    },
+                    "cookie": []
+                },
+                {
+                    "name": "修改已经删除的文章",
+                    "originalRequest": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Authorization",
+                                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2LCJleHAiOjE3NTczMzE2OTUsImlhdCI6MTc1NzMyOTg5NSwic3ViIjoidGVzdHVzZXIxMTEifQ.-26MTm3IpQcBDHzX4ulY2tEcdJ493czOfll5njG-_qs",
+                                "description": "",
+                                "disabled": false
+                            }
+                        ],
+                        "url": {
+                            "raw": "{{baseUrl}}/api/comment",
+                            "path": [
+                                "api",
+                                "comment"
+                            ],
+                            "host": [
+                                "{{baseUrl}}"
+                            ],
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"post_id\": 4,\n    \"content\": \"发发发发发\"\n}",
+                            "options": {
+                                "raw": {
+                                    "language": "json"
+                                }
+                            }
+                        }
+                    },
+                    "cookie": []
+                }
+            ],
+            "protocolProfileBehavior": {
+                "strictSSL": false,
+                "followRedirects": true
+            }
+        },
+        {
+            "name": "获取某篇文章的所有评论列表",
+            "description": "",
+            "event": [],
+            "auth": {},
+            "request": {
+                "auth": {},
+                "method": "GET",
+                "body": {},
+                "header": [
+                    {
+                        "key": "Authorization",
+                        "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2LCJleHAiOjE3NTczMzE2OTUsImlhdCI6MTc1NzMyOTg5NSwic3ViIjoidGVzdHVzZXIxMTEifQ.-26MTm3IpQcBDHzX4ulY2tEcdJ493czOfll5njG-_qs",
+                        "description": "",
+                        "type": "string"
+                    }
+                ],
+                "url": {
+                    "raw": "{{baseUrl}}/api/post/2/comments",
+                    "path": [
+                        "api",
+                        "post",
+                        "2",
+                        "comments"
+                    ],
+                    "host": [
+                        "{{baseUrl}}"
+                    ],
+                    "query": [],
+                    "variable": []
+                }
+            },
+            "response": [
+                {
+                    "name": "获取文章所有评论",
+                    "originalRequest": {
+                        "method": "GET",
+                        "header": [
+                            {
+                                "key": "Authorization",
+                                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo2LCJleHAiOjE3NTczMzE2OTUsImlhdCI6MTc1NzMyOTg5NSwic3ViIjoidGVzdHVzZXIxMTEifQ.-26MTm3IpQcBDHzX4ulY2tEcdJ493czOfll5njG-_qs",
+                                "description": "",
+                                "disabled": false
+                            }
+                        ],
+                        "url": {
+                            "raw": "{{baseUrl}}/api/post/2/comments",
+                            "path": [
+                                "api",
+                                "post",
+                                "2",
+                                "comments"
+                            ],
+                            "host": [
+                                "{{baseUrl}}"
+                            ],
+                            "query": [],
+                            "variable": []
+                        },
+                        "body": {}
+                    },
+                    "cookie": []
+                }
+            ],
+            "protocolProfileBehavior": {
+                "strictSSL": false,
+                "followRedirects": true
+            }
+        }
+    ],
+    "variable": [],
+    "event": [],
+    "auth": {}
+}
